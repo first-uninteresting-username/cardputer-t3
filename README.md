@@ -56,3 +56,7 @@ USB, so do not leave it installed.
 
 Snapshots run to hundreds of kilobytes, so JSON is parsed as it arrives and never held whole. The
 client keeps the newest 40 KB of text of the open thread, at most 8 KB per message.
+
+## License
+
+GPL-3.0-or-later, see [LICENSE](LICENSE). The font in `src/font_6x12.h` is in the public domain.
